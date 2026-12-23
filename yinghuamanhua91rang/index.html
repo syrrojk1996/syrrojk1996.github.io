@@ -1,0 +1,900 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>樱花漫画9.1_樱花漫画9.1在线阅读_樱花漫画9.1最新版资源站</title>
+<meta name="description" content="樱花漫画9.1是专注正版二次元漫画的在线阅读平台，汇聚热血、恋爱、悬疑等热门连载，支持樱花漫画9.1手机端流畅追更与书单收藏。">
+<meta name="keywords" content="樱花漫画9.1,樱花漫画,漫画在线阅读,樱花漫画9.1最新版,二次元漫画">
+<meta property="og:title" content="樱花漫画9.1_樱花漫画9.1在线阅读_樱花漫画9.1最新版资源站">
+<meta property="og:description" content="樱花漫画9.1在线阅读平台，集结热血、恋爱、悬疑等热门连载，支持移动端流畅追更。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#e0567a;
+  --brand-dark:#b03555;
+  --brand-soft:#fde8ee;
+  --accent:#5a4fcf;
+  --ink:#221c2c;
+  --ink-2:#4d4560;
+  --line:#e6ddea;
+  --bg:#faf6fb;
+  --card:#ffffff;
+  --ok:#2f9e6f;
+  --radius:16px;
+  --shadow:0 10px 28px rgba(90,79,207,.10);
+  --shadow-hover:0 16px 38px rgba(224,86,122,.20);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+
+/* 顶部信息条 */
+.topbar{
+  background:linear-gradient(90deg,var(--brand-dark),var(--accent));
+  color:#fff;font-size:.82rem;
+  padding:.45rem 0;letter-spacing:.02em;
+}
+.topbar .wrap{display:flex;flex-wrap:wrap;gap:.6rem 1.4rem;justify-content:space-between;align-items:center}
+.topbar a{color:#fff;text-decoration:underline}
+
+/* 头部 */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(250,246,251,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.head-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.01em;
+  color:var(--brand-dark);
+  display:flex;align-items:center;gap:.5rem;
+  white-space:nowrap;
+}
+.logo .dot{width:.72rem;height:.72rem;border-radius:50%;background:var(--brand);box-shadow:0 0 0 5px var(--brand-soft)}
+nav.main{display:flex;gap:.35rem;margin-left:auto;flex-wrap:wrap}
+nav.main a{
+  padding:.45rem .75rem;border-radius:999px;color:var(--ink-2);
+  font-size:.95rem;font-weight:600;transition:.22s;
+}
+nav.main a:hover,nav.main a:focus-visible{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+nav.main a.active{background:var(--brand);color:#fff}
+.burger{
+  display:none;margin-left:auto;width:44px;height:44px;border:1px solid var(--line);
+  border-radius:12px;background:var(--card);cursor:pointer;padding:0;
+  align-items:center;justify-content:center;flex-direction:column;gap:5px;
+}
+.burger span{width:20px;height:2px;background:var(--ink);transition:.25s;border-radius:2px}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:radial-gradient(1200px 500px at 80% -10%,#f6e3ef 0%,transparent 60%),
+             linear-gradient(160deg,#fdf1f5 0%,#f3f0fb 100%);
+  padding:3.2rem 0 2.8rem;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center}
+.eyebrow{
+  display:inline-block;background:var(--brand-soft);color:var(--brand-dark);
+  font-weight:700;font-size:.8rem;padding:.28rem .8rem;border-radius:999px;
+  letter-spacing:.08em;
+}
+h1{
+  font-size:clamp(1.85rem,4.2vw,2.9rem);
+  line-height:1.3;margin:.9rem 0 .8rem;letter-spacing:.01em;
+}
+h1 em{font-style:normal;color:var(--brand);}
+.hero p.lead{font-size:1.05rem;color:var(--ink-2);margin:0 0 1.4rem;max-width:38em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.72rem 1.35rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:.22s;background:transparent;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(224,86,122,.28)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none;color:#fff}
+.btn-ghost{border-color:var(--brand);color:var(--brand-dark);background:#fff}
+.btn-ghost:hover{background:var(--brand-soft);text-decoration:none}
+.hero-art{
+  border-radius:22px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);
+  background:#fff;
+}
+.hero-art img{aspect-ratio:4/3;object-fit:cover}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.4rem;margin-top:1.6rem}
+.hero-stats div strong{display:block;font-size:1.4rem;color:var(--brand-dark)}
+.hero-stats div span{font-size:.82rem;color:var(--ink-2)}
+
+/* 通用 section */
+section{padding:3.2rem 0}
+section:nth-of-type(even){background:#fdf9fc}
+.sec-head{margin-bottom:1.8rem;max-width:46em}
+.sec-head h2{
+  font-size:clamp(1.4rem,2.6vw,1.9rem);margin:0 0 .5rem;
+  padding-left:.85rem;border-left:5px solid var(--brand);line-height:1.35;
+}
+.sec-head p{color:var(--ink-2);margin:0}
+
+/* 数据条 */
+.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.metric{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.1rem;text-align:center;transition:.25s;
+}
+.metric:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover);border-color:#f3c9d8}
+.metric strong{display:block;font-size:1.75rem;color:var(--brand-dark);line-height:1.2}
+.metric span{font-size:.85rem;color:var(--ink-2)}
+
+/* 作品卡片 */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.4rem}
+.search-box{display:flex;gap:.5rem;flex:1 1 260px;max-width:420px}
+.search-box input{
+  flex:1;padding:.62rem .95rem;border:1px solid var(--line);border-radius:999px;
+  font-size:.95rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px var(--brand-soft)}
+.search-box button{
+  padding:.62rem 1.1rem;border-radius:999px;border:none;background:var(--accent);color:#fff;
+  font-weight:700;cursor:pointer;transition:.2s;
+}
+.search-box button:hover{filter:brightness(1.08)}
+.tags{display:flex;flex-wrap:wrap;gap:.45rem}
+.tag{
+  padding:.34rem .85rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;color:var(--ink-2);font-size:.85rem;cursor:pointer;transition:.2s;font-weight:600;
+}
+.tag:hover{border-color:var(--brand);color:var(--brand-dark)}
+.tag.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-info{font-size:.85rem;color:var(--ink-2);margin-bottom:.9rem}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:.28s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:#f3c9d8}
+.card .thumb{position:relative;overflow:hidden;background:#f4eef7}
+.card .thumb img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.card:hover .thumb img{transform:scale(1.06)}
+.badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(34,28,44,.78);color:#fff;
+  font-size:.74rem;padding:.2rem .6rem;border-radius:999px;font-weight:700;
+}
+.card-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{margin:0;font-size:1.05rem;line-height:1.45}
+.card-body p{margin:0;font-size:.9rem;color:var(--ink-2);flex:1}
+.card-meta{display:flex;align-items:center;gap:.6rem;font-size:.8rem;color:var(--ink-2);flex-wrap:wrap}
+.card-meta .k{color:var(--brand-dark);font-weight:700}
+.card-actions{display:flex;gap:.5rem;padding-top:.3rem}
+.mini{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.35rem .8rem;
+  font-size:.82rem;cursor:pointer;color:var(--ink-2);font-weight:600;transition:.2s;
+}
+.mini:hover{border-color:var(--brand);color:var(--brand-dark)}
+.mini.liked{background:var(--brand);border-color:var(--brand);color:#fff}
+.mini.saved{background:var(--accent);border-color:var(--accent);color:#fff}
+
+/* 特色两栏 */
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.two-col figure{margin:0;border-radius:20px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow)}
+.two-col figure img{aspect-ratio:5/4;object-fit:cover}
+.feature-list{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.75rem}
+.feature-list li{
+  display:flex;gap:.7rem;align-items:flex-start;background:#fff;border:1px solid var(--line);
+  border-radius:14px;padding:.85rem 1rem;font-size:.94rem;
+}
+.feature-list li::before{
+  content:"◆";color:var(--brand);font-size:.72rem;line-height:1.9;flex:none;
+}
+
+/* 时间线 */
+.timeline{position:relative;padding-left:1.6rem;margin-top:.5rem}
+.timeline::before{
+  content:"";position:absolute;left:.35rem;top:.4rem;bottom:.4rem;width:2px;
+  background:linear-gradient(var(--brand),var(--accent));
+}
+.tl-item{position:relative;padding:0 0 1.5rem .6rem}
+.tl-item::before{
+  content:"";position:absolute;left:-1.6rem;top:.55rem;width:.7rem;height:.7rem;border-radius:50%;
+  background:#fff;border:3px solid var(--brand);
+}
+.tl-item h3{margin:0 0 .3rem;font-size:1.02rem}
+.tl-item p{margin:0;font-size:.92rem;color:var(--ink-2)}
+.tl-item .date{font-size:.8rem;color:var(--accent);font-weight:700;letter-spacing:.03em}
+
+/* FAQ */
+.faq{display:grid;gap:.75rem;max-width:60rem}
+.qa{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.qa button{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 1.1rem;font-size:.98rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;font-family:inherit;
+}
+.qa button:hover{background:var(--brand-soft)}
+.qa .icon{color:var(--brand);font-size:1.1rem;transition:transform .25s;flex:none}
+.qa.open .icon{transform:rotate(45deg)}
+.qa .answer{max-height:0;overflow:hidden;transition:max-height .32s ease;padding:0 1.1rem}
+.qa.open .answer{max-height:320px;padding-bottom:1.05rem}
+.qa .answer p{margin:0;font-size:.92rem;color:var(--ink-2)}
+
+/* 订阅 */
+.subscribe{
+  background:linear-gradient(135deg,#2b2340,#4a2a49);
+  color:#fff;border-radius:24px;padding:2.4rem 2rem;display:grid;
+  grid-template-columns:1.2fr .8fr;gap:1.8rem;align-items:center;overflow:hidden;
+}
+.subscribe h2{color:#fff;border-color:var(--brand);margin-top:0}
+.subscribe p{color:#e3dcec;margin:.2rem 0 0}
+.sub-form{display:flex;gap:.6rem;flex-wrap:wrap}
+.sub-form input{
+  flex:1 1 200px;padding:.75rem 1rem;border-radius:999px;border:1px solid rgba(255,255,255,.28);
+  background:rgba(255,255,255,.1);color:#fff;font-size:.95rem;
+}
+.sub-form input::placeholder{color:#cdc4d9}
+.sub-form button{
+  padding:.75rem 1.4rem;border-radius:999px;border:none;background:var(--brand);color:#fff;
+  font-weight:700;cursor:pointer;transition:.2s;
+}
+.sub-form button:hover{background:#f0738f}
+
+/* 页脚 */
+footer.site{background:#211a2c;color:#c9c0d6;padding:2.6rem 0 1.4rem;font-size:.9rem}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:1.6rem}
+footer h4{color:#fff;margin:0 0 .7rem;font-size:.98rem}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
+footer a{color:#c9c0d6}
+footer a:hover{color:#fff}
+.copyright{
+  margin-top:2rem;padding-top:1.1rem;border-top:1px solid rgba(255,255,255,.12);
+  display:flex;flex-wrap:wrap;gap:.6rem 1.4rem;justify-content:space-between;color:#9d94ad;font-size:.84rem;
+}
+
+/* 浮动按钮 & Toast */
+.float-btn{
+  position:fixed;right:1.1rem;bottom:1.3rem;z-index:70;display:grid;gap:.6rem;
+}
+.float-btn button{
+  width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:#fff;
+  color:var(--brand-dark);font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);
+  display:grid;place-items:center;transition:.22s;
+}
+.float-btn button:hover{background:var(--brand);color:#fff;transform:translateY(-3px)}
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:rgba(34,28,44,.94);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:99;white-space:nowrap;
+  max-width:90vw;text-align:center;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .grid{grid-template-columns:repeat(2,1fr)}
+  .metrics{grid-template-columns:repeat(2,1fr)}
+  .two-col{grid-template-columns:1fr}
+  .subscribe{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .burger{display:flex}
+  nav.main{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;gap:.2rem;background:#fff;
+    border-bottom:1px solid var(--line);padding:.6rem .9rem 1rem;
+    box-shadow:0 14px 26px rgba(34,28,44,.12);
+    display:none;
+  }
+  nav.main.open{display:flex}
+  nav.main a{padding:.7rem .8rem;border-radius:10px}
+  .hero{padding:2.2rem 0 2rem}
+  .grid{grid-template-columns:1fr}
+  .metrics{grid-template-columns:1fr 1fr}
+  section{padding:2.4rem 0}
+  .foot-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1rem 1.6rem}
+}
+@media (max-width:420px){
+  .metrics{grid-template-columns:1fr}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"樱花漫画9.1",
+  "url":"https://www.example.com/",
+  "description":"樱花漫画9.1是一个专注正版二次元漫画的在线阅读平台，汇聚热血、恋爱、悬疑等热门连载，支持手机端流畅追更与书单收藏。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.example.com/search?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"樱花漫画9.1",
+  "url":"https://www.example.com/",
+  "logo":"https://images.unsplash.com/photo-1522199755839-a2bacb67c546?auto=format&fit=crop&w=400&q=70",
+  "foundingDate":"2019-04-08",
+  "description":"樱花漫画9.1致力于为读者提供清晰、稳定、有温度的中文漫画阅读体验。"
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>樱花漫画9.1 · 每周二、周五 20:00 定时更新 · 读者服务热线 400-0910-091</span>
+    <span>今日更新 <strong>26</strong> 部 · <a href="#latest">查看最新连载</a></span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap head-inner">
+    <a class="logo" href="#home"><span class="dot" aria-hidden="true"></span>樱花漫画9.1</a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main" id="nav" aria-label="主导航">
+      <a href="#home" class="active">首页</a>
+      <a href="#works">作品库</a>
+      <a href="#why">平台特色</a>
+      <a href="#news">更新动态</a>
+      <a href="#read">阅读指南</a>
+      <a href="#faq">常见问题</a>
+      <a href="#join">订阅</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">正版连载 · 每日更新</span>
+      <h1>樱花漫画9.1，让每一格画面都被好好读完</h1>
+      <p class="lead">樱花漫画9.1是面向中文读者的在线漫画阅读平台。我们以清晰的排版、稳定的加载与克制的广告，承载热血、恋爱、悬疑、日常与奇幻五大题材的连载作品。从校园走廊的一盏灯，到星际边缘的一次告别，樱花漫画9.1希望每位读者都能在这里找到属于自己的那一格分镜。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#works">浏览作品库</a>
+        <a class="btn btn-ghost" href="#read">查看阅读指南</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>4,280+</strong><span>在架连载作品</span></div>
+        <div><strong>96.4%</strong><span>章节加载完成率</span></div>
+        <div><strong>192</strong><span>签约原创作者</span></div>
+      </div>
+    </div>
+    <figure class="hero-art">
+      <img src="https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?auto=format&fit=crop&w=900&q=70"
+           alt="樱花漫画9.1读者在窗边翻阅在线漫画页面的场景">
+    </figure>
+  </div>
+</section>
+
+<section id="metrics">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>樱花漫画9.1 平台数据一览</h2>
+      <p>数据来自樱花漫画9.1 过去十二个月的实际运行统计，用于帮助新读者快速了解平台的更新节奏与服务能力。</p>
+    </div>
+    <div class="metrics">
+      <div class="metric"><strong>26 部/日</strong><span>日均更新章节数</span></div>
+      <div class="metric"><strong>1.8 s</strong><span>移动端首屏平均加载</span></div>
+      <div class="metric"><strong>7 类</strong><span>阅读器排版主题</span></div>
+      <div class="metric"><strong>31 万</strong><span>月度活跃读者</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="works">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>樱花漫画9.1 热门作品库</h2>
+      <p>以下作品均在樱花漫画9.1 独家或同步连载。你可以按题材筛选，也可以输入作品名或作者名进行即时检索，结果会实时刷新。</p>
+    </div>
+
+    <div class="toolbar">
+      <div class="search-box">
+        <input type="search" id="searchInput" placeholder="搜索作品名 / 作者 / 题材，如：悬疑" aria-label="搜索樱花漫画9.1作品">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+      <div class="tags" id="tagBar" role="group" aria-label="按题材筛选">
+        <button class="tag on" data-tag="全部">全部</button>
+        <button class="tag" data-tag="热血">热血</button>
+        <button class="tag" data-tag="恋爱">恋爱</button>
+        <button class="tag" data-tag="悬疑">悬疑</button>
+        <button class="tag" data-tag="日常">日常</button>
+        <button class="tag" data-tag="奇幻">奇幻</button>
+      </div>
+    </div>
+    <p class="filter-info" id="filterInfo" aria-live="polite">当前显示全部作品，共 6 部。</p>
+
+    <div class="grid" id="workGrid">
+
+      <article class="card" data-tag="热血" data-key="赤羽纪事 方岸 热血 校园 战斗">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=70"
+               alt="樱花漫画9.1热血连载《赤羽纪事》的夜色山脊封面图">
+          <span class="badge">连载中 · 第 138 话</span>
+        </div>
+        <div class="card-body">
+          <h3>赤羽纪事</h3>
+          <p>少年方岸在一次雷雨夜觉醒赤羽血脉，被卷入旧城区十二个家族的旧账。作品以密集的短帧与克制配色，把“热血”写成了一场耐心的对峙。</p>
+          <div class="card-meta"><span class="k">方岸</span><span>热血 / 校园战斗</span></div>
+          <div class="card-actions">
+            <button class="mini like" data-count="1248">点赞 <span>1248</span></button>
+            <button class="mini save">收藏书单</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="恋爱" data-key="四月末的站台 林知夏 恋爱 校园 都市">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=700&q=70"
+               alt="樱花漫画9.1恋爱作品《四月末的站台》中站台候车人物的封面图">
+          <span class="badge">连载中 · 第 92 话</span>
+        </div>
+        <div class="card-body">
+          <h3>四月末的站台</h3>
+          <p>两个每天坐同一班末班车的人，用一张张车票拼出了彼此的日常。林知夏以极简线条记录等待，也记录樱花漫画9.1 读者最熟悉的那种“刚好遇见”。</p>
+          <div class="card-meta"><span class="k">林知夏</span><span>恋爱 / 都市日常</span></div>
+          <div class="card-actions">
+            <button class="mini like" data-count="976">点赞 <span>976</span></button>
+            <button class="mini save">收藏书单</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="悬疑" data-key="雾港第九格 陈砚 悬疑 推理 都市">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=700&q=70"
+               alt="樱花漫画9.1悬疑连载《雾港第九格》中雾中港口灯塔的封面图">
+          <span class="badge">连载中 · 第 61 话</span>
+        </div>
+        <div class="card-body">
+          <h3>雾港第九格</h3>
+          <p>雾港接连出现九张空白的九宫格海报，每一张都指向一桩旧案。陈砚的叙事在樱花漫画9.1 的分镜里把线索藏进背景道具，重看才有收获。</p>
+          <div class="card-meta"><span class="k">陈砚</span><span>悬疑 / 本格推理</span></div>
+          <div class="card-actions">
+            <button class="mini like" data-count="1583">点赞 <span>1583</span></button>
+            <button class="mini save">收藏书单</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="日常" data-key="巷口第七家 苏禾 日常 治愈 邻里">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=700&q=70"
+               alt="樱花漫画9.1日常治愈作品《巷口第七家》里的老巷门脸封面图">
+          <span class="badge">连载中 · 第 210 话</span>
+        </div>
+        <div class="card-body">
+          <h3>巷口第七家</h3>
+          <p>一家开了三十年的修表铺，七个进进出出的街坊。苏禾把治愈系漫画写得很轻，却在樱花漫画9.1 的评论区留下很多关于“回家”的回忆。</p>
+          <div class="card-meta"><span class="k">苏禾</span><span>日常 / 治愈群像</span></div>
+          <div class="card-actions">
+            <button class="mini like" data-count="842">点赞 <span>842</span></button>
+            <button class="mini save">收藏书单</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="奇幻" data-key="星骸书简 白昴 奇幻 冒险 少年">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1444703686981-a3abbc4d4fe3?auto=format&fit=crop&w=700&q=70"
+               alt="樱花漫画9.1奇幻冒险作品《星骸书简》的银河星空封面图">
+          <span class="badge">连载中 · 第 47 话</span>
+        </div>
+        <div class="card-body">
+          <h3>星骸书简</h3>
+          <p>一艘载着最后一座图书馆的飞船，在星骸之间寻找收信人。白昴用大量留白处理宇宙尺度，是樱花漫画9.1 奇幻分区里被反复推荐的收藏级作品。</p>
+          <div class="card-meta"><span class="k">白昴</span><span>奇幻 / 太空冒险</span></div>
+          <div class="card-actions">
+            <button class="mini like" data-count="1327">点赞 <span>1327</span></button>
+            <button class="mini save">收藏书单</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="热血" data-key="铁线球 周砺 热血 竞技 体育">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1552072092-7f9b8d63efcb?auto=format&fit=crop&w=700&q=70"
+               alt="樱花漫画9.1竞技漫画《铁线球》中训练场边的球与铁网封面图">
+          <span class="badge">连载中 · 第 75 话</span>
+        </div>
+        <div class="card-body">
+          <h3>铁线球</h3>
+          <p>一支连球衣都要自己缝的校队，靠一套“铁线防守”打进市级联赛。周砺把赛场之外的训练日常画得扎实，也让樱花漫画9.1 的热血题材多了一层现实感。</p>
+          <div class="card-meta"><span class="k">周砺</span><span>热血 / 校园竞技</span></div>
+          <div class="card-actions">
+            <button class="mini like" data-count="1105">点赞 <span>1105</span></button>
+            <button class="mini save">收藏书单</button>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section id="why">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>为什么读者愿意留在樱花漫画9.1</h2>
+      <p>阅读体验不是一句口号。樱花漫画9.1 把精力放在加载速度、排版可读性与更新透明度这三件事上。</p>
+    </div>
+    <div class="two-col">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1516979187457-637abb4f9353?auto=format&fit=crop&w=900&q=70"
+             alt="樱花漫画9.1移动端阅读器在平板与手机上展示分镜排版的效果">
+      </figure>
+      <div>
+        <h3>把“读得下去”做成技术指标</h3>
+        <p>樱花漫画9.1 的阅读器采用分段懒加载，单话 40 页的章节在 4G 环境下也能在 1.8 秒内完成首屏渲染。图片按设备像素比自适应输出，既避免放大发虚，也不会在手机上浪费流量。夜间、护眼、高对比三套主题可以双击画面快速切换，长时间追更的读者会感到明显差别。</p>
+        <ul class="feature-list">
+          <li><strong>稳定更新</strong>：每周二、周五 20:00 为固定更新时段，延迟不超过 15 分钟，站内公告与订阅推送同步发出。</li>
+          <li><strong>清晰版权</strong>：全部上架作品标注授权来源与作者，读者可查看章节上线时间与修订记录。</li>
+          <li><strong>克制的广告</strong>：正文阅读页不插入中途弹窗，页间广告仅保留底部一条可关闭横幅。</li>
+          <li><strong>可用书单</strong>：收藏、点赞、追更三种状态分开记录，书单支持按题材分组，换设备后仍可恢复。</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="news">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>樱花漫画9.1 更新动态与站内资讯</h2>
+      <p>这里记录樱花漫画9.1 近期的版本迭代、连载调整与作者访谈，帮助读者了解平台节奏。</p>
+    </div>
+    <div class="timeline">
+      <div class="tl-item">
+        <span class="date">2026年11月28日</span>
+        <h3>阅读器 3.4 版本上线：竖向连续滚动优化</h3>
+        <p>针对长章节，樱花漫画9.1 重写了连续滚动时的预取逻辑，滑动过程中不再出现空白等待。同时新增“仅加载当前话”开关，适合按需阅读的读者。</p>
+      </div>
+      <div class="tl-item">
+        <span class="date">2026年11月12日</span>
+        <h3>《雾港第九格》第 60 话特别企划</h3>
+        <p>作者陈砚在樱花漫画9.1 专栏发布了九宫格海报表的单格解析，说明每一处道具的对应关系，回应了读者在评论区提出的 14 个疑问。</p>
+      </div>
+      <div class="tl-item">
+        <span class="date">2026年10月30日</span>
+        <h3>新作者扶持计划第二期开放投稿</h3>
+        <p>本期计划面向校园、都市日常与轻悬疑三个方向，共开放 30 个签约名额。通过审核的作品将在樱花漫画9.1 首页“新作试读”分区获得两周推荐位。</p>
+      </div>
+      <div class="tl-item">
+        <span class="date">2026年10月8日</span>
+        <h3>书架同步功能覆盖全部注册用户</h3>
+        <p>登录账号后，收藏与追更记录会在云端保存 180 天。樱花漫画9.1 也提醒读者定期绑定手机号，避免更换设备后丢失书单。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="read">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>樱花漫画9.1 阅读指南</h2>
+      <p>如果你是第一次来到樱花漫画9.1，下面这些说明可以帮你更快找到想读的作品，并把阅读习惯固定下来。</p>
+    </div>
+    <div class="grid">
+      <article class="card">
+        <div class="card-body">
+          <h3>一、从题材入手挑选</h3>
+          <p>樱花漫画9.1 的作品库按热血、恋爱、悬疑、日常、奇幻五个主标签组织。新读者建议先看“热门作品库”里的六部代表作，它们分别覆盖了五种题材的典型节奏，能较快确认自己的口味。</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-body">
+          <h3>二、善用搜索与筛选</h3>
+          <p>页面顶部的搜索框支持作品名、作者名与题材词混合检索，输入后回车即可过滤。与标签筛选组合使用时，两个条件会同时生效，结果数量会在列表上方实时提示。</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-body">
+          <h3>三、管理你的追更列表</h3>
+          <p>在作品卡片上点击“收藏书单”可加入个人书架，点击“点赞”会记录你的偏好。这两种状态彼此独立：收藏用于找工作，点赞用于给作者反馈，两者都会在账号内长期保存。</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-body">
+          <h3>四、选择合适的阅读器主题</h3>
+          <p>日间阅读推荐使用默认浅色主题；夜间或长时间阅读时切换到深色主题可降低眼睛负担。樱花漫画9.1 的图片会随主题自动调整亮度，不改变原图比例与分镜顺序。</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-body">
+          <h3>五、关注更新时段</h3>
+          <p>平台固定更新时间为每周二、周五 20:00。连载作品在详情页会标注下一次更新日期，章节列表上线的同时会生成站内通知，订阅后可在消息中心集中查看。</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-body">
+          <h3>六、参与社区反馈</h3>
+          <p>每部作品页下方都开放评论区，作者会定期回复集中的问题。如果你发现页面显示异常，可以通过页脚的服务入口提交反馈，樱花漫画9.1 会在两个工作日内回应。</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>樱花漫画9.1 常见问题</h2>
+      <p>以下是读者咨询频率较高的几个问题，点击标题可展开查看答案。</p>
+    </div>
+    <div class="faq" id="faqList">
+      <div class="qa">
+        <button type="button" aria-expanded="false">樱花漫画9.1 的作品是正版授权吗？<span class="icon">+</span></button>
+        <div class="answer"><p>是的。樱花漫画9.1 上架作品均与作者或版权方签署授权协议，作品详情页会标注授权来源与生效时间。若你发现疑似未授权内容，可通过页脚服务入口举报，我们会在核实后处理。</p></div>
+      </div>
+      <div class="qa">
+        <button type="button" aria-expanded="false">为什么某些章节显示“暂未开放”？<span class="icon">+</span></button>
+        <div class="answer"><p>部分新章节会根据出版计划延后上架，通常延后 24 至 72 小时。章节列表会给出预计开放时间，你也可以在作品页开启更新提醒，开放后第一时间收到通知。</p></div>
+      </div>
+      <div class="qa">
+        <button type="button" aria-expanded="false">换手机后我的收藏会丢吗？<span class="icon">+</span></button>
+        <div class="answer"><p>只要在更换设备前完成账号登录并绑定手机号，收藏与追更记录会在云端保存 180 天，登录新设备后自动恢复。未登录状态下的收藏仅保存在当前浏览器中。</p></div>
+      </div>
+      <div class="qa">
+        <button type="button" aria-expanded="false">页面加载慢或者图片模糊怎么办？<span class="icon">+</span></button>
+        <div class="answer"><p>先确认网络环境是否稳定，再尝试在阅读器中切换清晰度设置。樱花漫画9.1 会根据设备像素比输出图片，如果仍然模糊，可在评论区或服务入口反馈具体作品与章节号，技术同学会排查。</p></div>
+      </div>
+      <div class="qa">
+        <button type="button" aria-expanded="false">作者如何向樱花漫画9.1 投稿？<span class="icon">+</span></button>
+        <div class="answer"><p>新作者扶持计划每年开放两期，投稿需提交 20 页以上的分镜样稿、故事大纲与作者简介。审核周期通常为 15 个工作日，通过后会收到站内信与邮件通知。</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="latest">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>樱花漫画9.1 近期章节更新</h2>
+      <p>以下为最近上线的章节记录，按时间倒序排列，便于追更读者快速定位。</p>
+    </div>
+    <div class="two-col">
+      <div>
+        <ul class="feature-list">
+          <li><strong>《赤羽纪事》第 138 话</strong>　方岸与旧城区第七家族的谈判进入僵局，本话结尾出现首次正面交手。</li>
+          <li><strong>《雾港第九格》第 61 话</strong>　第九张海报正式出现，与前八张的构图差异揭示了侦破方向。</li>
+          <li><strong>《四月末的站台》第 92 话</strong>　末班车停运公告发布，两人的通勤路线被迫改变。</li>
+          <li><strong>《巷口第七家》第 210 话</strong>　修表铺迎来第一位预约三年的客人，铺子里多了一张旧照片。</li>
+          <li><strong>《星骸书简》第 47 话</strong>　太空图书馆收到第一封回信，信纸来自完全陌生的星域编号。</li>
+        </ul>
+      </div>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1456324504439-367cee3b3c32?auto=format&fit=crop&w=900&q=70"
+             alt="樱花漫画9.1读者在书桌上翻阅漫画连载的阅读场景">
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section id="join">
+  <div class="wrap">
+    <div class="subscribe">
+      <div>
+        <h2 style="border-color:#f0a2b6">订阅樱花漫画9.1 更新提醒</h2>
+        <p>留下邮箱，每周二、周五更新后我们会发一封简短的更新清单，只包含你追更作品的章节标题，随时可退订。</p>
+      </div>
+      <form class="sub-form" id="subForm" novalidate>
+        <input type="email" id="subEmail" placeholder="请输入你的邮箱地址" aria-label="邮箱地址">
+        <button type="submit">订阅更新</button>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>关于樱花漫画9.1</h4>
+        <p>樱花漫画9.1 是一个以中文读者为中心的在线漫画阅读平台，自 2019 年起持续引入原创连载与合作作品，现维护 4,280 余部在架作品。我们相信，好的阅读体验建立在稳定的服务与清晰的版权之上。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#works">作品库</a></li>
+          <li><a href="#why">平台特色</a></li>
+          <li><a href="#news">更新动态</a></li>
+          <li><a href="#read">阅读指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>题材分区</h4>
+        <ul>
+          <li><a href="#works">热血战斗</a></li>
+          <li><a href="#works">恋爱日常</a></li>
+          <li><a href="#works">悬疑推理</a></li>
+          <li><a href="#works">治愈群像</a></li>
+          <li><a href="#works">奇幻冒险</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务与支持</h4>
+        <ul>
+          <li><a href="#faq">帮助中心</a></li>
+          <li><a href="#join">更新订阅</a></li>
+          <li><a href="#news">作者投稿</a></li>
+          <li><a href="#home">版权声明</a></li>
+          <li><a href="#home">读者反馈</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 樱花漫画9.1 · 保留所有权利</span>
+      <span>客服热线 400-0910-091 · 服务时间 每日 9:00–21:00</span>
+    </div>
+  </div>
+</footer>
+
+<div class="float-btn">
+  <button type="button" id="copyLink" aria-label="复制当前链接" title="复制链接">⧉</button>
+  <button type="button" id="toTop" aria-label="回到页面顶部" title="回到顶部">↑</button>
+</div>
+
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast'), toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger'), nav = document.getElementById('nav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      nav.querySelectorAll('a').forEach(function(x){ x.classList.remove('active'); });
+      a.classList.add('active');
+    });
+  });
+
+  /* 搜索 + 标签筛选 */
+  var input = document.getElementById('searchInput'),
+      searchBtn = document.getElementById('searchBtn'),
+      tagBar = document.getElementById('tagBar'),
+      info = document.getElementById('filterInfo'),
+      cards = Array.prototype.slice.call(document.querySelectorAll('#workGrid .card')),
+      currentTag = '全部';
+
+  function applyFilter(){
+    var kw = (input.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag');
+      var key = (card.getAttribute('data-key') || '').toLowerCase();
+      var text = card.textContent.toLowerCase() + ' ' + key;
+      var tagOk = (currentTag === '全部') || (tag === currentTag);
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var show = tagOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    var tagText = currentTag === '全部' ? '全部作品' : '「' + currentTag + '」题材';
+    var kwText = kw ? '，关键词“' + input.value.trim() + '”' : '';
+    info.textContent = '当前显示' + tagText + kwText + '，共 ' + shown + ' 部。';
+  }
+
+  tagBar.addEventListener('click', function(e){
+    var btn = e.target.closest('.tag');
+    if(!btn) return;
+    tagBar.querySelectorAll('.tag').forEach(function(t){ t.classList.remove('on'); });
+    btn.classList.add('on');
+    currentTag = btn.getAttribute('data-tag');
+    applyFilter();
+  });
+  searchBtn.addEventListener('click', function(){
+    applyFilter();
+    showToast('已按关键词筛选作品');
+  });
+  input.addEventListener('input', applyFilter);
+  input.addEventListener('keydown', function(e){ if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); } });
+
+  /* 点赞与收藏状态 */
+  document.getElementById('workGrid').addEventListener('click', function(e){
+    var like = e.target.closest('.like');
+    if(like){
+      var numEl = like.querySelector('span');
+      var base = parseInt(like.getAttribute('data-count'), 10);
+      var liked = like.classList.toggle('liked');
+      if(liked){
+        numEl.textContent = base + 1;
+        like.setAttribute('data-count', base + 1);
+        showToast('已为这部作品点赞');
+      }else{
+        numEl.textContent = base - 1;
+        like.setAttribute('data-count', base - 1);
+        showToast('已取消点赞');
+      }
+      return;
+    }
+    var save = e.target.closest('.save');
+    if(save){
+      var saved = save.classList.toggle('saved');
+      save.textContent = saved ? '已加入书单' : '收藏书单';
+      showToast(saved ? '已加入你的追更书单' : '已从追更书单移除');
+    }
+  });
+
+  /* FAQ 展开折叠 */
+  document.getElementById('faqList').addEventListener('click', function(e){
+    var btn = e.target.closest('button');
+    if(!btn) return;
+    var qa = btn.closest('.qa');
+    var open = qa.classList.toggle('open');
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    btn.querySelector('.icon').textContent = open ? '×' : '+';
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制到剪贴板'); },
+        function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 回到顶部 */
+  document.getElementById('toTop').addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  });
+
+  /* 订阅表单 */
+  document.getElementById('subForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = document.getElementById('subEmail').value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+    if(!ok){ showToast('请输入正确的邮箱地址'); return; }
+    showToast('订阅成功，更新清单将发送至 ' + v);
+    this.reset();
+  });
+})();
+</script>
+</body>
+</html>

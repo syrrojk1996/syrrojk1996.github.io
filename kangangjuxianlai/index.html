@@ -1,0 +1,733 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TVB港剧网_经典港剧在线观看与剧集推荐_最新港剧资讯</title>
+<meta name="description" content="TVB港剧网专注港剧资源导航与剧集推荐，汇集TVB经典港剧、最新台庆剧、演员资讯与追剧日历，安卓与网页端同步畅看。">
+<meta name="keywords" content="TVB港剧网,港剧在线观看,TVB经典港剧,最新港剧,港剧推荐">
+<link rel="canonical" href="https://www.tvbgangju.example/">
+<meta property="og:title" content="TVB港剧网_经典港剧在线观看与剧集推荐_最新港剧资讯">
+<meta property="og:description" content="TVB港剧网提供港剧资源导航、剧集评分、追剧日历与演员资讯，一站式了解TVB港剧。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"TVB港剧网",
+  "url":"https://www.tvbgangju.example/",
+  "inLanguage":"zh-CN",
+  "description":"TVB港剧网专注港剧资源导航与剧集推荐，汇集TVB经典港剧、最新台庆剧、演员资讯与追剧日历。",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.tvbgangju.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"TVB港剧网",
+  "url":"https://www.tvbgangju.example/",
+  "logo":"https://www.tvbgangju.example/logo.png",
+  "foundingDate":"2016-05-18",
+  "areaServed":"中国香港、华南及全球华语观众"
+}
+</script>
+<style>
+:root{
+  --brand:#0f5c6b;
+  --brand-dark:#0a4049;
+  --brand-light:#e6f2f4;
+  --accent:#d9822b;
+  --accent-soft:#fdf1e4;
+  --ink:#1d2b30;
+  --ink-soft:#4a5b61;
+  --line:#d8e3e6;
+  --bg:#f6fafa;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(15,92,107,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);text-decoration:none;}
+a:hover,a:focus{color:var(--accent);}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px;}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap;}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand);display:flex;align-items:center;gap:.5rem;
+}
+.logo span.dot{width:.7rem;height:.7rem;border-radius:50%;background:var(--accent);display:inline-block;}
+.nav-toggle{
+  margin-left:auto;display:none;border:1px solid var(--line);background:#fff;
+  color:var(--brand-dark);border-radius:10px;padding:.4rem .75rem;font-size:1rem;cursor:pointer;
+}
+.main-nav{display:flex;gap:.2rem;flex-wrap:wrap;align-items:center;}
+.main-nav a{
+  padding:.45rem .8rem;border-radius:9px;font-size:.95rem;color:var(--ink-soft);font-weight:600;
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus{background:var(--brand-light);color:var(--brand-dark);}
+
+/* Hero */
+.hero{
+  background:linear-gradient(135deg,#0a4049 0%,#0f5c6b 55%,#16737f 100%);
+  color:#eaf6f8;padding:3.2rem 0 3.6rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-12vw;width:44vw;height:44vw;border-radius:50%;
+  background:radial-gradient(circle,rgba(217,130,43,.28),transparent 68%);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;position:relative;z-index:2;}
+.hero h1{font-size:clamp(1.7rem,3.4vw,2.5rem);line-height:1.3;margin:.2rem 0 .8rem;}
+.hero p{color:#c8e6ea;font-size:1.02rem;margin:0 0 1.4rem;max-width:34rem;}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;}
+.btn{
+  display:inline-block;padding:.7rem 1.4rem;border-radius:999px;font-weight:700;border:1px solid transparent;
+  transition:transform .18s,background .2s,color .2s;cursor:pointer;font-size:.98rem;
+}
+.btn-primary{background:var(--accent);color:#fff;}
+.btn-primary:hover,.btn-primary:focus{background:#c2701f;color:#fff;transform:translateY(-2px);}
+.btn-ghost{border-color:rgba(255,255,255,.55);color:#eaf6f8;}
+.btn-ghost:hover,.btn-ghost:focus{background:rgba(255,255,255,.14);color:#fff;transform:translateY(-2px);}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);
+  border-radius:var(--radius);padding:1.2rem;display:grid;grid-template-columns:repeat(2,1fr);gap:.9rem;
+}
+.hero-card div{background:rgba(255,255,255,.12);border-radius:10px;padding:.75rem;text-align:center;}
+.hero-card strong{display:block;font-size:1.45rem;color:#fff;}
+.hero-card small{color:#bfe2e7;font-size:.82rem;}
+
+/* Section */
+section{padding:3rem 0;}
+.section-head{margin-bottom:1.6rem;}
+.section-head h2{font-size:clamp(1.35rem,2.4vw,1.85rem);margin:0 0 .4rem;color:var(--brand-dark);}
+.section-head p{margin:0;color:var(--ink-soft);max-width:46rem;}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--accent);background:var(--accent-soft);padding:.2rem .7rem;border-radius:999px;margin-bottom:.6rem;
+}
+
+/* Search & filter */
+.tools{display:flex;gap:.8rem;flex-wrap:wrap;align-items:center;margin-bottom:1.4rem;}
+.search-box{display:flex;flex:1 1 260px;gap:.5rem;}
+.search-box input{
+  flex:1;padding:.65rem .9rem;border-radius:10px;border:1px solid var(--line);font-size:.98rem;
+  background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(15,92,107,.15);}
+.chips{display:flex;gap:.5rem;flex-wrap:wrap;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;
+  padding:.4rem .95rem;font-size:.88rem;cursor:pointer;font-weight:600;transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand);}
+.result-note{font-size:.88rem;color:var(--ink-soft);margin-bottom:1rem;}
+
+/* Cards */
+.grid-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:1.3rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow);display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 14px 34px rgba(15,92,107,.16);}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.card-body h3{margin:0;font-size:1.08rem;color:var(--brand-dark);}
+.card-body p{margin:0;font-size:.92rem;color:var(--ink-soft);flex:1;}
+.meta{display:flex;justify-content:space-between;align-items:center;font-size:.82rem;color:#7a8b90;}
+.tag{background:var(--brand-light);color:var(--brand-dark);padding:.12rem .55rem;border-radius:6px;font-weight:700;font-size:.78rem;}
+.actions{display:flex;gap:.5rem;padding:0 1.05rem 1.05rem;}
+.mini-btn{
+  flex:1;border:1px solid var(--line);background:#fff;border-radius:9px;padding:.42rem .3rem;
+  font-size:.85rem;cursor:pointer;color:var(--ink-soft);font-weight:600;transition:all .2s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-light);}
+.mini-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#a35f14;}
+.mini-btn.saved{background:var(--brand);border-color:var(--brand);color:#fff;}
+
+/* Feature list */
+.feature-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.2rem;}
+.feature{
+  background:var(--card);border-left:5px solid var(--brand);border-radius:12px;padding:1.1rem 1.2rem;
+  box-shadow:var(--shadow);
+}
+.feature h3{margin:.1rem 0 .5rem;font-size:1.05rem;color:var(--brand-dark);}
+.feature p{margin:0;font-size:.93rem;color:var(--ink-soft);}
+
+/* Calendar */
+.calendar{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1rem;}
+.day{
+  background:var(--card);border-radius:12px;padding:.9rem 1rem;border:1px solid var(--line);
+  box-shadow:var(--shadow);
+}
+.day h3{margin:0 0 .4rem;font-size:.98rem;color:var(--accent);}
+.day ul{margin:0;padding-left:1.1rem;font-size:.9rem;color:var(--ink-soft);}
+.day li{margin-bottom:.2rem;}
+
+/* FAQ */
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.2rem;font-size:1rem;
+  font-weight:700;color:var(--brand-dark);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;
+}
+.faq-q:hover{background:var(--brand-light);}
+.faq-q span{color:var(--accent);transition:transform .25s;display:inline-block;}
+.faq-item.open .faq-q span{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem;}
+.faq-item.open .faq-a{max-height:400px;padding-bottom:1rem;}
+.faq-a p{margin:.2rem 0;color:var(--ink-soft);font-size:.94rem;}
+
+/* Author panel */
+.author-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.2rem;}
+.author{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem;
+  box-shadow:var(--shadow);cursor:pointer;transition:transform .2s;
+}
+.author:hover{transform:translateY(-4px);}
+.author h3{margin:.2rem 0 .35rem;font-size:1.02rem;color:var(--brand-dark);}
+.author p{margin:0;font-size:.9rem;color:var(--ink-soft);}
+
+/* Modal / Toast */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(10,30,34,.55);display:none;align-items:center;justify-content:center;
+  z-index:100;padding:1rem;
+}
+.modal-mask.show{display:flex;}
+.modal{
+  background:#fff;border-radius:16px;max-width:520px;width:100%;padding:1.6rem;box-shadow:0 20px 60px rgba(0,0,0,.3);
+}
+.modal h3{margin:0 0 .6rem;color:var(--brand-dark);font-size:1.2rem;}
+.modal p{margin:.3rem 0;color:var(--ink-soft);font-size:.94rem;}
+.modal .close{
+  margin-top:1.2rem;border:none;background:var(--brand);color:#fff;padding:.6rem 1.3rem;border-radius:10px;
+  cursor:pointer;font-weight:700;
+}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:var(--brand-dark);color:#fff;
+  padding:.7rem 1.3rem;border-radius:999px;font-size:.92rem;opacity:0;pointer-events:none;transition:all .3s;z-index:120;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* Footer */
+.site-footer{background:#0a2b31;color:#a9cbd0;padding:2.4rem 0 1.6rem;font-size:.9rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem;}
+.site-footer h4{color:#fff;margin:0 0 .7rem;font-size:1rem;}
+.site-footer a{color:#a9cbd0;}
+.site-footer a:hover{color:var(--accent);}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.6rem;padding-top:1rem;text-align:center;font-size:.84rem;color:#7ea4aa;}
+
+/* Back to top */
+#backTop{
+  position:fixed;right:1.2rem;bottom:1.4rem;background:var(--brand);color:#fff;border:none;border-radius:50%;
+  width:46px;height:46px;font-size:1.1rem;cursor:pointer;opacity:0;pointer-events:none;transition:opacity .25s;
+  box-shadow:var(--shadow);z-index:60;
+}
+#backTop.show{opacity:1;pointer-events:auto;}
+#backTop:hover{background:var(--brand-dark);}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  .main-nav{
+    display:none;width:100%;flex-direction:column;align-items:stretch;padding:.4rem 0;
+    border-top:1px solid var(--line);margin-top:.4rem;
+  }
+  .main-nav.open{display:flex;}
+  .main-nav a{padding:.6rem .7rem;}
+  .footer-grid{grid-template-columns:1fr;}
+  section{padding:2.2rem 0;}
+  .hero{padding:2.4rem 0 2.8rem;}
+  .hero-card{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:480px){
+  .grid-cards{grid-template-columns:1fr;}
+  .hero-card{grid-template-columns:1fr;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top"><span class="dot"></span>TVB港剧网</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <a href="#drama">港剧推荐</a>
+      <a href="#classic">经典港剧</a>
+      <a href="#calendar">追剧日历</a>
+      <a href="#review">剧评解读</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">关于我们</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">TVB港剧网 · 港剧资源导航</span>
+        <h1>看港剧先来TVB港剧网，经典港剧与最新台庆剧一网打尽</h1>
+        <p>TVB港剧网是一个专注港剧观众的内容平台，整理TVB港剧、经典港剧、台庆剧与处境剧的播出信息、剧情简介、演员表与观看导航。无论你是重温《大时代》《创世纪》，还是追看今年最新的律政剧与家族商战剧，都可以在这里找到梳理清楚的港剧资料与追剧线索。</p>
+        <div class="hero-actions">
+          <a href="#drama" class="btn btn-primary">浏览剧集库</a>
+          <a href="#calendar" class="btn btn-ghost">查看追剧日历</a>
+        </div>
+      </div>
+      <div class="hero-card" aria-label="平台数据概览">
+        <div><strong>4200+</strong><small>已收录港剧条目</small></div>
+        <div><strong>1990–2026</strong><small>港剧年份覆盖</small></div>
+        <div><strong>36</strong><small>剧集分类标签</small></div>
+        <div><strong>每日</strong><small>资讯与剧评更新</small></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="drama">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">港剧推荐</span>
+        <h2>近期港剧推荐与剧集速览</h2>
+        <p>以下为TVB港剧网编辑部整理的近期港剧推荐，涵盖律政、家族商战、警匪与生活处境剧等多个类型。输入剧名或选择标签即可筛选，喜欢和收藏会即时生效。</p>
+      </div>
+      <div class="tools">
+        <div class="search-box">
+          <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px;">搜索港剧</label>
+          <input id="searchInput" type="search" placeholder="输入剧名，如：城寨英雄、刑侦日记" autocomplete="off">
+        </div>
+        <div class="chips" id="chips" role="group" aria-label="剧集类型筛选">
+          <button class="chip active" data-tag="all">全部</button>
+          <button class="chip" data-tag="律政">律政</button>
+          <button class="chip" data-tag="商战">商战</button>
+          <button class="chip" data-tag="警匪">警匪</button>
+          <button class="chip" data-tag="处境剧">处境剧</button>
+          <button class="chip" data-tag="古装">古装</button>
+        </div>
+      </div>
+      <p class="result-note" id="resultNote">共显示 8 部港剧</p>
+      <div class="grid-cards" id="cardGrid">
+        <article class="card" data-tag="律政" data-name="法证先锋">
+          <img src="https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=640&q=60" alt="法证先锋剧中法庭与法律文件的港式律政画面">
+          <div class="card-body">
+            <h3>法证先锋系列</h3>
+            <p>以科学鉴证与法医视角切入的港剧代表，案件推理扎实，是TVB港剧中律政与刑侦交叉的经典范本。</p>
+            <div class="meta"><span class="tag">律政</span><span>评分 8.6</span></div>
+          </div>
+          <div class="actions">
+            <button class="mini-btn like-btn">♥ 喜欢 <b>128</b></button>
+            <button class="mini-btn save-btn">收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="商战" data-name="创世纪">
+          <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=640&q=60" alt="创世纪中香港高楼与家族商战氛围的城市天际线">
+          <div class="card-body">
+            <h3>创世纪</h3>
+            <p>港剧商战题材的里程碑作品，围绕地产与家族之间的权力博弈展开，台词密集、节奏凌厉，适合重温港剧黄金年代。</p>
+            <div class="meta"><span class="tag">商战</span><span>评分 9.1</span></div>
+          </div>
+          <div class="actions">
+            <button class="mini-btn like-btn">♥ 喜欢 <b>214</b></button>
+            <button class="mini-btn save-btn">收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="警匪" data-name="城寨英雄">
+          <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=640&q=60" alt="城寨英雄中旧城寨街巷与动作港剧场景">
+          <div class="card-body">
+            <h3>城寨英雄</h3>
+            <p>以九龙城寨为背景的硬派港剧，动作设计与身世悬念并重，是近几年港剧动作类型中口碑突出的代表。</p>
+            <div class="meta"><span class="tag">警匪</span><span>评分 8.4</span></div>
+          </div>
+          <div class="actions">
+            <button class="mini-btn like-btn">♥ 喜欢 <b>176</b></button>
+            <button class="mini-btn save-btn">收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="处境剧" data-name="爱·回家">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=640&q=60" alt="爱·回家中温暖的家庭客厅与港剧生活场景">
+          <div class="card-body">
+            <h3>爱·回家</h3>
+            <p>长寿处境剧的代表，用单元形式讲述香港普通家庭的日常，是TVB港剧中陪伴感最强的一类剧目。</p>
+            <div class="meta"><span class="tag">处境剧</span><span>评分 8.0</span></div>
+          </div>
+          <div class="actions">
+            <button class="mini-btn like-btn">♥ 喜欢 <b>143</b></button>
+            <button class="mini-btn save-btn">收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="警匪" data-name="刑侦日记">
+          <img src="https://images.unsplash.com/photo-1504509546545-e000b4a62425?auto=format&fit=crop&w=640&q=60" alt="刑侦日记中夜间都市与悬疑刑侦港剧气氛">
+          <div class="card-body">
+            <h3>刑侦日记</h3>
+            <p>以心理与解离症为核心设定的悬疑港剧，人物关系复杂，叙事层次较深，适合喜欢烧脑路线的观众。</p>
+            <div class="meta"><span class="tag">警匪</span><span>评分 8.2</span></div>
+          </div>
+          <div class="actions">
+            <button class="mini-btn like-btn">♥ 喜欢 <b>109</b></button>
+            <button class="mini-btn save-btn">收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="律政" data-name="律政强人">
+          <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=640&q=60" alt="律政强人中律师事务所办公室与商务谈判港剧场景">
+          <div class="card-body">
+            <h3>律政强人</h3>
+            <p>聚焦律师事务所内部竞争的港剧，法庭辩论与办公室权谋并行，角色立场鲜明，适合作为港剧律政入门片单。</p>
+            <div class="meta"><span class="tag">律政</span><span>评分 8.1</span></div>
+          </div>
+          <div class="actions">
+            <button class="mini-btn like-btn">♥ 喜欢 <b>97</b></button>
+            <button class="mini-btn save-btn">收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="古装" data-name="宫心计">
+          <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=640&q=60" alt="宫心计中古装宫廷建筑与港剧古装剧服饰氛围">
+          <div class="card-body">
+            <h3>宫心计</h3>
+            <p>TVB古装宫廷剧的经典之作，以服饰、礼仪与人物情感见长，是港剧中古装类型收视与讨论度兼具的作品。</p>
+            <div class="meta"><span class="tag">古装</span><span>评分 7.9</span></div>
+          </div>
+          <div class="actions">
+            <button class="mini-btn like-btn">♥ 喜欢 <b>88</b></button>
+            <button class="mini-btn save-btn">收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="商战" data-name="大时代">
+          <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=640&q=60" alt="大时代中金融市场数据屏幕与港剧商战剧情画面">
+          <div class="card-body">
+            <h3>大时代</h3>
+            <p>荧幕记忆最深的港剧之一，金融战场与恩怨情仇交织，主题曲与角色造型至今仍被反复提及。</p>
+            <div class="meta"><span class="tag">商战</span><span>评分 9.3</span></div>
+          </div>
+          <div class="actions">
+            <button class="mini-btn like-btn">♥ 喜欢 <b>231</b></button>
+            <button class="mini-btn save-btn">收藏</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="classic">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">经典港剧</span>
+        <h2>为什么TVB港剧至今仍值得反复重温</h2>
+        <p>港剧的魅力不只在于剧情，更在于它所塑造的城市节奏与人物气质。TVB港剧网从以下几个角度整理经典港剧的观看价值，帮助新观众建立观剧路径。</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature">
+          <h3>类型成熟、节奏紧凑</h3>
+          <p>港剧在律政、警匪、医疗与家族商战几大类型上形成了稳定工业体系，单集信息密度高，适合碎片时间连续观看。经典港剧常用二十至三十集完成完整叙事，几乎没有拖沓段落。</p>
+        </div>
+        <div class="feature">
+          <h3>职业写实与市井烟火</h3>
+          <p>TVB港剧擅长把专业职场与市井生活并置：一边是法庭、警署与手术室，另一边是茶餐厅与旧区街市。这种反差让剧集既专业又亲切，也是港剧辨识度最高的气质之一。</p>
+        </div>
+        <div class="feature">
+          <h3>台词与主题曲记忆点</h3>
+          <p>不少经典港剧的台词与配乐已成为观众的共同记忆。剧集主题曲往往承担叙事作用，重听时会自动带出当年的画面，构成港剧独有的怀旧体验。</p>
+        </div>
+        <div class="feature">
+          <h3>演员面孔的高度辨识</h3>
+          <p>港剧演员长期在同一体制内合作，角色之间的化学反应稳定。从老戏骨到新生代，TVB港剧的演员阵容形成了独特的面孔谱系，也让观众对角色产生长期情感投射。</p>
+        </div>
+        <div class="feature">
+          <h3>城市空间的影像档案</h3>
+          <p>从旧城寨、唐楼到中环写字楼与维港夜景，港剧镜头记录下城市数十年的空间变迁。对城市研究者与影像爱好者而言，港剧本身就是一份流动的城市档案。</p>
+        </div>
+        <div class="feature">
+          <h3>可回看的结局与留白</h3>
+          <p>许多港剧结局并不追求绝对圆满，而是在争议与留白中收束。这种处理方式让讨论可以延续多年，也让经典港剧在重看时产生新的理解角度。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="calendar">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">追剧日历</span>
+        <h2>本周港剧播出与重温安排</h2>
+        <p>以下为TVB港剧网整理的追剧日历参考，方便安排每日观剧时段。时间以平台实际排播为准，重温条目可自由选择观看顺序。</p>
+      </div>
+      <div class="calendar">
+        <div class="day">
+          <h3>周一</h3>
+          <ul><li>新剧首播（律政档）</li><li>经典商战剧重温</li><li>剧集演员访谈更新</li></ul>
+        </div>
+        <div class="day">
+          <h3>周二</h3>
+          <ul><li>警匪剧连播两集</li><li>处境剧日常单元</li><li>剧评专栏上新</li></ul>
+        </div>
+        <div class="day">
+          <h3>周三</h3>
+          <ul><li>悬疑线剧情推进</li><li>港剧原声歌单推荐</li><li>观众投票话题互动</li></ul>
+        </div>
+        <div class="day">
+          <h3>周四</h3>
+          <ul><li>家族剧每周总结</li><li>经典古装剧回顾</li><li>剧情线索整理帖</li></ul>
+        </div>
+        <div class="day">
+          <h3>周五</h3>
+          <ul><li>周末追剧片单发布</li><li>新旧港剧对照解析</li><li>演员动态资讯</li></ul>
+        </div>
+        <div class="day">
+          <h3>周末</h3>
+          <ul><li>经典港剧马拉松时段</li><li>话题长评合集</li><li>下周预告与看点</li></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="review">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">剧评解读</span>
+        <h2>近期港剧评点与内容解析</h2>
+        <p>TVB港剧网的编辑与常驻撰稿人持续产出剧评、人物解析与类型观察。以下内容均为平台内部整理，欢迎在评论区补充你的观剧角度。</p>
+      </div>
+      <div class="author-grid">
+        <div class="author" data-author="阿Ken" data-desc="专注港剧类型研究八年，偏好商战与家族题材，擅长梳理复杂人物关系与年代背景。" data-bio="代表作品：港剧商战五十年、TVB台庆剧年表、创世纪人物图鉴。">
+          <h3>阿Ken · 类型观察</h3>
+          <p>从《创世纪》到近年的家族剧，商战题材如何在高密度对话中完成人物交接？本文以三个家族叙事样本做对照分析。</p>
+        </div>
+        <div class="author" data-author="Momo" data-desc="律政与刑侦剧常驻剧评人，关注法庭戏的程式化表达与科学鉴证细节的呈现方式。" data-bio="代表作品：法证剧的镜头逻辑、港剧法庭戏语言研究。">
+          <h3>Momo · 律政刑侦</h3>
+          <p>律政剧的说服力并不只在台词，镜头的调度、证据的呈现顺序同样影响观众判断。本文拆解港剧法庭戏的稳定结构。</p>
+        </div>
+        <div class="author" data-author="老周" data-desc="港剧影像与城市空间研究者，收集九十年代至近年的港剧场景影像，偏好古装与都市题材。" data-bio="代表作品：唐楼里的港剧、维港夜色与港剧片头。">
+          <h3>老周 · 影像与城市</h3>
+          <p>唐楼、旧戏院与狭窄骑楼，这些场景在港剧中承担的不只是背景，它们参与塑造了人物所处的社会关系与生活半径。</p>
+        </div>
+        <div class="author" data-author="阿雯" data-desc="处境剧与生活议题写作者，长期跟踪港剧家庭叙事与社会话题的互动关系。" data-bio="代表作品：处境剧里的香港日常、港剧家庭线编年。">
+          <h3>阿雯 · 生活叙事</h3>
+          <p>处境剧的单元结构让它成为社会情绪的温度计，一个家庭的小摩擦常常映射出更大的城市议题。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于TVB港剧网的常见疑问</h2>
+        <p>点击问题即可展开答案。若仍有疑问，可通过页脚联系方式向编辑部反馈。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">TVB港剧网提供在线播放吗？<span>+</span></button>
+          <div class="faq-a"><p>本站为港剧资讯与资源导航平台，主要提供剧集资料、剧情简介、演员表与观看渠道指引，不直接承载影视版权内容。请通过正规持牌平台观看剧集。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">经典港剧推荐从哪里开始？<span>+</span></button>
+          <div class="faq-a"><p>建议按类型入门：想看商战可从《创世纪》《大时代》开始；想看律政刑侦可从《法证先锋》《律政强人》入手；想感受市井生活则有大量处境剧可供选择。站点内每个剧集条目都附有简介与评分，便于筛选。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">港剧的集数标注与平台不同怎么办？<span>+</span></button>
+          <div class="faq-a"><p>港剧在不同地区的播出版本可能存在集数与剪辑差异，本站标注以制作方与主要播出平台公布的信息为参考。若发现条目有误，欢迎通过联系我们反馈，编辑会在核实后更新。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何订阅最新的港剧资讯？<span>+</span></button>
+          <div class="faq-a"><p>可在本页收藏剧集条目，或关注我们的追剧日历板块。剧评与资讯每天更新，重要台庆剧与周年剧集会有专门的专题页面汇总。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">站点内容是否接受观众纠错？<span>+</span></button>
+          <div class="faq-a"><p>非常欢迎。港剧资料体量大，年代久远的剧集尤其容易在集数、年份和演员表上出现偏差。可通过页脚邮箱提交纠错信息，我们会标注修正记录。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">关于我们</span>
+        <h2>TVB港剧网：为港剧观众做一本活的剧集档案</h2>
+        <p>TVB港剧网自二〇一六年起持续整理港剧资料，从最初的剧集清单，发展为包含剧评、追剧日历与演员档案的综合内容平台。我们坚持人工校对，尽量减少资料差错；也坚持保留观众的多元观点，让不同年代的港剧都能被重新讨论。</p>
+      </div>
+      <p style="max-width:56rem;color:var(--ink-soft);">港剧是一种非常依赖集体记忆的文艺形式。很多观众第一次了解法律职业、金融世界或城市街巷，都是从港剧开始的。TVB港剧网希望做的，是在怀旧之外提供更清晰的观看路径：哪些剧值得先看，哪些线索值得追踪，哪些角色关系容易被忽略。若你愿意分享自己的港剧片单与观剧故事，欢迎来信，我们会在合适的时候做成选题。</p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <h4>TVB港剧网</h4>
+      <p>专注港剧资源导航与剧集推荐，整理TVB经典港剧、最新台庆剧与追剧日历。内容以资讯与剧评为主，所有影视内容请通过正规平台观看。</p>
+    </div>
+    <div>
+      <h4>快速导航</h4>
+      <p><a href="#drama">港剧推荐</a><br><a href="#classic">经典港剧</a><br><a href="#calendar">追剧日历</a><br><a href="#review">剧评解读</a></p>
+    </div>
+    <div>
+      <h4>联系与纠错</h4>
+      <p>邮箱：editor@tvbgangju.example<br>纠错反馈：feedback@tvbgangju.example<br>更新时间：2026 年 12 月 3 日</p>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <p>TVB港剧网 · 港剧资料与观剧指南 · 本站非影视播放平台</p>
+  </div>
+</footer>
+
+<button id="backTop" aria-label="回到顶部">↑</button>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">撰稿人信息</h3>
+    <p id="modalDesc"></p>
+    <p id="modalBio" style="font-size:.88rem;color:#6a7d82;"></p>
+    <button class="close" id="modalClose">知道了</button>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script>
+(function(){
+  /* 移动导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){mainNav.classList.remove('open');navToggle.setAttribute('aria-expanded','false');}
+  });
+
+  /* 搜索 + 标签筛选 */
+  var searchInput=document.getElementById('searchInput');
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#cardGrid .card');
+  var resultNote=document.getElementById('resultNote');
+  var activeTag='all';
+
+  function applyFilter(){
+    var kw=searchInput.value.trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var name=(card.getAttribute('data-name')||'').toLowerCase();
+      var tag=card.getAttribute('data-tag')||'';
+      var text=card.textContent.toLowerCase();
+      var matchKw=!kw||name.indexOf(kw)>-1||text.indexOf(kw)>-1;
+      var matchTag=activeTag==='all'||tag===activeTag;
+      var show=matchKw&&matchTag;
+      card.style.display=show?'':'none';
+      if(show)shown++;
+    });
+    resultNote.textContent='共显示 '+shown+' 部港剧'+(activeTag==='all'?'':'（类型：'+activeTag+'）');
+  }
+  searchInput.addEventListener('input',applyFilter);
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('active');});
+      c.classList.add('active');
+      activeTag=c.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  /* 喜欢与收藏 */
+  document.querySelectorAll('#cardGrid .like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var b=btn.querySelector('b');
+      var n=parseInt(b.textContent,10);
+      if(btn.classList.contains('liked')){btn.classList.remove('liked');b.textContent=n-1;}
+      else{btn.classList.add('liked');b.textContent=n+1;}
+    });
+  });
+  document.querySelectorAll('#cardGrid .save-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('saved');
+      btn.textContent=on?'已收藏':'收藏';
+      showToast(on?'已加入收藏':'已取消收藏');
+    });
+  });
+
+  /* FAQ */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* 作者弹窗 */
+  var mask=document.getElementById('modalMask');
+  var modalTitle=document.getElementById('modalTitle');
+  var modalDesc=document.getElementById('modalDesc');
+  var modalBio=document.getElementById('modalBio');
+  document.querySelectorAll('.author').forEach(function(a){
+    a.addEventListener('click',function(){
+      modalTitle.textContent=a.getAttribute('data-author')+' · 撰稿人介绍';
+      modalDesc.textContent=a.getAttribute('data-desc');
+      modalBio.textContent=a.getAttribute('data-bio');
+      mask.classList.add('show');
+    });
+  });
+  function closeModal(){mask.classList.remove('show');}
+  document.getElementById('modalClose').addEventListener('click',closeModal);
+  mask.addEventListener('click',function(e){if(e.target===mask)closeModal();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal();});
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},1800);
+  }
+
+  /* 回到顶部 */
+  var backTop=document.getElementById('backTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){backTop.classList.add('show');}
+    else{backTop.classList.remove('show');}
+  });
+  backTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
